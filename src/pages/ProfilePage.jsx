@@ -17,9 +17,9 @@ export default function ProfilePage() {
         {/* Profile Information */}
         <div className="text-center">
           <h2 className="text-xl md:text-2xl font-bold text-gray-800 mb-2">
-            Jeremy Cavellino Sulistyo
+            Maulana Yusuf Muhammad
           </h2>
-          <p className="text-gray-600 text-lg">NIM: 21120123140162</p>
+          <p className="text-gray-600 text-lg">NIM: 21120123140166</p>
         </div>
       </div>
     </div>
